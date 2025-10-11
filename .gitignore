@@ -1,0 +1,21 @@
+# Archivos auxiliares generados por LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Archivos de compilación y PDF final (el PDF se genera, no se almacena)
+*.pdf
+
+# Carpetas de herramientas (como _minted)
+_minted*/
+
+# Archivos del sistema operativo y editores comunes
+.DS_Store
+Thumbs.db
+*.swp
